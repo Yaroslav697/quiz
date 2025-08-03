@@ -14,3 +14,4 @@ for q, a in questions.items():
         print("Неправильно")
 
         print(f"Ваш результат: {score} из {len(questions)}")
+        print(1)
